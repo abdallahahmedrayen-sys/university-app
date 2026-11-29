@@ -11,9 +11,9 @@ function App() {
   const [etudiants,setEtudiants ] = useState( [
   {
           id: 1,
-          prenom:"Aziz",
-          nom:"Ayoub",
-          email : "azizayoub656@example.com",
+          prenom:"Abdallah",
+          nom:"Ahmed Rayen",
+          email : "abdallahahmedrayen@gmail.com",
           telephone : "00000000",
           filiere : "Glsi",
           anneeEtude : "2ème année",
